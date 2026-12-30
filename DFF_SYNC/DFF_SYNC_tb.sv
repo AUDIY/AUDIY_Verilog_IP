@@ -9,7 +9,7 @@
 *
 * License
 --------------------------------------------------------------------------------
-| Copyright AUDIY 2026 - 2027.                                                        |
+| Copyright AUDIY 2026 - 2027.                                                 |
 |                                                                              |
 | This source describes Open Hardware and is licensed under the CERN-OHL-P v2. |
 |                                                                              |
