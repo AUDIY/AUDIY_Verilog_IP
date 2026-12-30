@@ -3,9 +3,9 @@
 *
 * Back Eular Method Differentiator (w/ M-length Latch) Module
 *
-* Version: 1.03
+* Version: 1.04
 * Author : AUDIY
-* Date   : 2024/12/22
+* Date   : 2026/12/30
 * 
 * Port
 *   Input
@@ -30,7 +30,7 @@
 *
 * License under CERN-OHL-P v2
 --------------------------------------------------------------------------------
-| Copyright AUDIY 2024 - 2026.                                                 |
+| Copyright AUDIY 2024 - 2027.                                                 |
 |                                                                              |
 | This source describes Open Hardware and is licensed under the CERN-OHL-P v2. |
 |                                                                              |

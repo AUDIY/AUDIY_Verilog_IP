@@ -3,13 +3,13 @@
 *
 * Testbench for ARESETN_SYNC.sv
 *
-* Version: 1.02
+* Version: 1.03
 * Author : AUDIY
-* Date   : 2025/03/23
+* Date   : 2026/12/30
 *
 * License under CERN-OHL-P v2
 --------------------------------------------------------------------------------
-| Copyright AUDIY 2024 - 2026.                                                 |
+| Copyright AUDIY 2024 - 2027.                                                 |
 |                                                                              |
 | This source describes Open Hardware and is licensed under the CERN-OHL-P v2. |
 |                                                                              |
