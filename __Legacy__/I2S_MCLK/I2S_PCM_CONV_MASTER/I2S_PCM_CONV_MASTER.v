@@ -3,9 +3,9 @@
 *
 * I2S to PCM Converter (Synchronous w/ MCLK)
 * 
-* Version: 0.12
+* Version: 0.13
 * Author : AUDIY
-* Date   : 2024/12/22
+* Date   : 2026/12/30
 * 
 * Port
 *   Input
@@ -27,7 +27,7 @@
 *
 * License under CERN-OHL-P v2
 --------------------------------------------------------------------------------
-| Copyright AUDIY 2024 - 2025.                                                 |
+| Copyright AUDIY 2024 - 2027.                                                 |
 |                                                                              |
 | This source describes Open Hardware and is licensed under the CERN-OHL-P v2. |
 |                                                                              |

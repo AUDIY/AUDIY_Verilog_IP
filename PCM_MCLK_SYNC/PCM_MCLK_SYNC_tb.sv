@@ -3,13 +3,13 @@
 *
 * Testbench for PCM_MCLK_SYNC.v
 *
-* Version: 1.00
+* Version: 1.01
 * Author : AUDIY
-* Date   : 2025/06/26
+* Date   : 2026/12/30
 *
 * License under CERN-OHL-P v2
 --------------------------------------------------------------------------------
-| Copyright AUDIY 2025 - 2026.                                                 |
+| Copyright AUDIY 2025 - 2027.                                                 |
 |                                                                              |
 | This source describes Open Hardware and is licensed under the CERN-OHL-P v2. |
 |                                                                              |

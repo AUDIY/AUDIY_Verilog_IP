@@ -3,9 +3,9 @@
 *
 * D-FF Synchronizer for asynchronous signal
 *
-* Version: 0.20
+* Version: 0.21
 * Author : AUDIY
-* Date   : 2026/04/26
+* Date   : 2026/12/30
 *
 * Port
 *   Input
@@ -22,7 +22,7 @@
 *
 * License
 --------------------------------------------------------------------------------
-| Copyright AUDIY 2026.                                                        |
+| Copyright AUDIY 2026 - 2027.                                                 |
 |                                                                              |
 | This source describes Open Hardware and is licensed under the CERN-OHL-P v2. |
 |                                                                              |

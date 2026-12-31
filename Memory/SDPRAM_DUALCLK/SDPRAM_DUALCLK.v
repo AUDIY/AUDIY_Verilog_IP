@@ -3,9 +3,9 @@
 *
 * Simple Dual-Port RAM (Dual Clock)
 *
-* Version: 0.10
+* Version: 0.11
 * Author : AUDIY
-* Date   : 2026/04/13
+* Date   : 2026/12/30
 *
 * Port
 *   Input
@@ -27,7 +27,7 @@
 *
 * License under CERN-OHL-P v2
 --------------------------------------------------------------------------------
-| Copyright AUDIY 2026.                                                        |
+| Copyright AUDIY 2026 - 2027.                                                 |
 |                                                                              |
 | This source describes Open Hardware and is licensed under the CERN-OHL-P v2. |
 |                                                                              |
